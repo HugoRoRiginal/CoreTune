@@ -1,0 +1,6 @@
+{
+  "name": "CoreTune — Controlo Root de CPU, Térmica e Bateria",
+  "description": "Painel de controlo com acesso root para alternar o governador de CPU entre Equilibrado e Performance, monitorizar temperaturas dos núcleos e acompanhar métricas de bateria em tempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
